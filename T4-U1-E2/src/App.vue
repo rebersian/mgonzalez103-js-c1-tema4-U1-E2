@@ -47,7 +47,7 @@ body {
 }
 
 .card {
-  width: 180px;
+  width: 220px;
   padding: 20px;
   border-radius: 14px;
   background: #ececec;

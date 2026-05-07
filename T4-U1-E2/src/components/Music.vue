@@ -7,8 +7,8 @@
     <p>{{ estado }}</p>
 
     <div class="buttons">
-      <button @click="pausar">{{ estado === 'Reproduciendo' ? 'Pausa' : 'Reanudar' }}</button>
-      <button @click="next">Next</button>
+      <button @click="pausar">{{ estado === 'Reproduciendo' ? 'Pausa' : 'Reproducir' }}</button>
+      <button @click="next">Siguiente</button>
     </div>
   </div>
 </template>
